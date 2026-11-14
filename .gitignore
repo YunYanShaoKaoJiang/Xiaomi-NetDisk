@@ -1,0 +1,30 @@
+# Gradle
+.gradle/
+.kotlin/
+build/
+app/build/
+
+# 本机配置（含 SDK 路径与签名口令，绝不入库）
+local.properties
+
+# 产物
+*.apk
+*.idsig
+*.aab
+*.zip
+
+# 签名文件
+*.jks
+*.keystore
+
+# 第三方 jar 走 Maven 依赖，只保留 xposed 编译桩
+libs/*.jar
+!libs/xposed-stub.jar
+
+# 旧的非 Gradle 构建残留（保留在本地，不入库）
+/AndroidManifest.xml
+/assets/
+/res/
+/src/
+/build.sh
+/xposed-stub/
